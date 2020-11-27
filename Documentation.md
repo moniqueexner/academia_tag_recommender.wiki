@@ -1,0 +1,1 @@
+The documentation can be found at [https://academia-tag-recommender.readthedocs.io/en/latest/](https://academia-tag-recommender.readthedocs.io/en/latest/).
